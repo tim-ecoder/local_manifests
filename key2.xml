@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <!-- device repos -->
-    <project name="tim-ecoder/android_device_blackberry_sdm660-common" path="device/blackberry/sdm660-common" remote="github" revision="lineage-22.2" />
-    <project name="tim-ecoder/android_device_blackberry_athena" path="device/blackberry/athena" remote="github" revision="lineage-22.2" />
+    <project name="tim-ecoder/android_device_blackberry_sdm660-common" path="device/blackberry/sdm660-common" remote="github" revision="lineage-23.2" />
+    <project name="tim-ecoder/android_device_blackberry_athena" path="device/blackberry/athena" remote="github" revision="lineage-23.2" />
 
     <!-- blobz -->
-    <project name="tim-ecoder/android_vendor_blackberry_sdm660-common" path="vendor/blackberry/sdm660-common" remote="github" revision="lineage-22.2" />
-    <project name="tim-ecoder/android_vendor_blackberry_athena" path="vendor/blackberry/athena" remote="github" revision="lineage-22.2" />
+    <project name="tim-ecoder/android_vendor_blackberry_sdm660-common" path="vendor/blackberry/sdm660-common" remote="github" revision="lineage-23.2" />
+    <project name="tim-ecoder/android_vendor_blackberry_athena" path="vendor/blackberry/athena" remote="github" revision="lineage-23.2" />
 
     <!-- kernel -->
-    <project name="tim-ecoder/android_kernel_blackberry_sdm660" path="kernel/blackberry/sdm660" remote="github" revision="lineage-22.2" />
+    <project name="tim-ecoder/android_kernel_blackberry_sdm660-4p19" path="kernel/blackberry/sdm660-4p19" remote="github" revision="lineage23.2-athena" />
 
     <!-- hardware -->
-    <project name="tim-ecoder/android_hardware_blackberry" path="hardware/blackberry" remote="github" revision="lineage-22.2-athena" />
+    <project name="tim-ecoder/android_hardware_blackberry" path="hardware/blackberry" remote="github" revision="lineage-23.2-athena" />
 
     <!-- framework -->
     <remove-project path="frameworks/base"/>
-    <project name="tim-ecoder/android_frameworks_base" path="frameworks/base" remote="github" revision="lineage-22.2-athena" />
+    <project name="tim-ecoder/android_frameworks_base" path="frameworks/base" remote="github" revision="lineage-23.2-athena" />
 
 </manifest>
