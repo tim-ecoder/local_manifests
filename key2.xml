@@ -3,21 +3,19 @@
     <!-- device repos -->
     <project name="tim-ecoder/android_device_blackberry_sdm660-common" path="device/blackberry/sdm660-common" remote="github" revision="lineage-22.2" />
     <project name="tim-ecoder/android_device_blackberry_athena" path="device/blackberry/athena" remote="github" revision="lineage-22.2" />
-    <project name="FumoEnterprises/android_device_blackberry_luna" path="device/blackberry/luna" remote="github" revision="lineage-22.2" />
 
     <!-- blobz -->
     <project name="tim-ecoder/android_vendor_blackberry_sdm660-common" path="vendor/blackberry/sdm660-common" remote="github" revision="lineage-22.2" />
     <project name="tim-ecoder/android_vendor_blackberry_athena" path="vendor/blackberry/athena" remote="github" revision="lineage-22.2" />
-    <project name="FumoEnterprises/android_vendor_blackberry_luna" path="vendor/blackberry/luna" remote="github" revision="lineage-22.2" />
 
     <!-- kernel -->
     <project name="tim-ecoder/android_kernel_blackberry_sdm660" path="kernel/blackberry/sdm660" remote="github" revision="lineage-22.2" />
 
     <!-- hardware -->
-    <project name="tim-ecoder/android_hardware_blackberry" path="hardware/blackberry" remote="github" revision="lineage-22.2" />
+    <project name="tim-ecoder/android_hardware_blackberry" path="hardware/blackberry" remote="github" revision="lineage-22.2-athena" />
 
     <!-- framework -->
     <remove-project path="frameworks/base"/>
-    <project name="tim-ecoder/android_frameworks_base" path="frameworks/base" remote="github" revision="lineage-22.2" />
+    <project name="tim-ecoder/android_frameworks_base" path="frameworks/base" remote="github" revision="lineage-22.2-athena" />
 
 </manifest>
